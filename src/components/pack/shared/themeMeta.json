@@ -1,0 +1,27 @@
+{
+  "pack": "gallery-portfolio",
+  "palette": "preset:paper-duet",
+  "forkMode": "bespoke-light",
+  "buildMode": "bespoke-light",
+  "heroMode": "bespoke-light",
+  "heroVisualMode": "photo",
+  "needsSampleMedia": false,
+  "siteLanguage": "en",
+  "derived": true,
+  "brandHex": "#C97E8A",
+  "surface": "light",
+  "imageMood": "bright natural daylight photography with subtle crimson red brand accents and clean airy neutrals",
+  "contrast": {
+    "fgOnBg": 16.19,
+    "fgOnCard": 17.35,
+    "mutedFgOnBg": 6.59,
+    "primaryFgOnPrimary": 5.62,
+    "primaryOnBg": 2.88
+  },
+  "preset": "paper-duet",
+  "presetTitle": "Paper Duet",
+  "fontPreset": "editorial-serif",
+  "surfaceFamily": "warm-light",
+  "photoStyle": "bright natural daylight photography with subtle crimson red brand accents and clean airy neutrals",
+  "photoSize": "1792*1024"
+}
